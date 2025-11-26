@@ -1,0 +1,27 @@
+{% load static %}  <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <title>{% block title %}Meu Blog{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'css/blog.css' %}">
+
+</head>
+<body>
+    <header>
+        <h1>⋆. 𐙚˚࿔ vitorinha's blog 🌸 𝜗𝜚˚⋆</h1>
+        <hr>
+        
+    </header>
+<img src="https://i.pinimg.com/1200x/b9/21/ab/b921ab39a570b3d7b75e414e430e3a96.jpg">
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbDZxZnV2dTE4YzIwZ212ODVpeHJ2NDFkZ2I0M2pzNnAxb25hZGlicSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RLEkkLLcHr0d6QQ8qQ/giphy.gif">
+    <footer>
+        <hr>
+        <p>⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</p>
+    </footer>
+</body>
+</html>
